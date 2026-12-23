@@ -1,3 +1,9 @@
+"""Kitchen Perfumery inspired-by sandalwood formula by Lime.
+
+Champion scene: a linen shirt after rain, creamy sandalwood over dry
+leather; validation checks the 100g total and required sections.
+"""
+
 import os
 from pathlib import Path
 
