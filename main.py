@@ -1,17 +1,17 @@
 import os
 from pathlib import Path
 
-TITLE = "Iris in a Cashmere Coat: 100g, Cream Over Sandalwood"
-AMOUNTS = [0.35, 0.05, 0.40, 1.70, 1.10, 1.20, 0.20, 4.50, 2.80, 0.80, 3.00, 1.00, 0.90, 0.50, 0.30, 0.40, 0.30, 0.50, 80.00]
+TITLE = "Cardamom Over Cedar Shavings: 100g, Green and Dry"
+AMOUNTS = [0.70, 0.10, 0.40, 0.20, 1.00, 1.40, 0.05, 0.15, 4.00, 2.20, 1.20, 3.80, 1.40, 1.60, 0.60, 0.60, 0.20, 0.10, 0.30, 80.00]
 EXPECTED_TOTAL = 100.00
-ENTRY = """Iris in a Cashmere Coat — inspired-by sandalwood, 100g at 20%
-TOP (0.80g): cardamom EO 0.35; violet leaf absolute 0.05; bergamot FCF 0.40.
-HEART (4.20g): alpha-ionone 1.70; methyl ionone gamma 1.10; Hedione 1.20; orris butter 0.20.
-BASE (15.00g): Sandalore 4.50; Javanol 2.80; Ebanol 0.80; Iso E Super 3.00; Ambroxan 1.00; Virginia cedarwood 0.90; Suederal leather accord 0.50; Haitian vetiver 0.30; coumarin 0.40; vanillin 0.30; Galaxolide 0.50.
+ENTRY = """Cardamom Over Cedar Shavings — inspired-by sandalwood, 100g at 20%
+TOP (1.40g): cardamom EO 0.70; violet leaf absolute 0.10; bergamot FCF 0.40; elemi resinoid 0.20.
+HEART (2.60g): alpha-ionone (iris) 1.00; Hedione 1.40; orris butter 0.05; cypriol (papyrus facet) 0.15.
+BASE (16.00g): Sandalore 4.00; Javanol 2.20; Ebanol 1.20; Iso E Super 3.80; Ambroxan 1.40; Virginia cedarwood 1.60; Suederal leather accord 0.60; Haitian vetiver 0.60; coumarin 0.20; vanillin 0.10; Galaxolide 0.30.
 DILUTION: concentrate 20.00g + perfumer's alcohol 80.00g = 100.00g, 20% parfum.
-METHOD: Amber glass, 0.01g scale: powders into alcohol first, stir clear, then base, heart, top. Shake 1 minute. Macerate dark/cool 21 days, shaking every other day; rest 48h, bottle. Judge in week three, when iris turns creamy.
-WEAR: cool iris over warm sandalwood, leather only a whisper at the hem.
-PATCH TEST: pea-size dab inside elbow, wait 24h; do not wear if red/itchy. Avoid eyes/broken skin; flammable; check supplier IFRA limits before scaling."""
+METHOD: Amber glass, 0.01g scale: dissolve powders in alcohol, add base, heart, top last. Shake 1 minute. Macerate dark/cool 14 days, shaking daily week one; rest 7 days. Strip-test day 7 and 21.
+WEAR: green spice over pencil-cedar and warm sandalwood, white shirt in heat.
+PATCH TEST: pea-size dab inside elbow, wait 24h; skip if red/itchy — spice-forward top. Avoid eyes/broken skin; flammable; check IFRA limits."""
 
 def main():
     assert abs(sum(AMOUNTS) - EXPECTED_TOTAL) < 0.005, sum(AMOUNTS)
